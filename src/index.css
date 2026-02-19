@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: linear-gradient(
+    135deg,
+    #fdf2f8,
+    #f3e8ff,
+    #e0f2fe
+  );
+}
