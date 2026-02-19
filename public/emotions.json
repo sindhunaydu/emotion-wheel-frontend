@@ -1,0 +1,243 @@
+{
+"name": "root",
+"children": [
+{
+"name": "Happy",
+"children": [
+{
+"name": "Content",
+"children": [
+{
+"name": "Peaceful",
+"children": []
+},
+{
+"name": "Satisfied",
+"children": []
+}
+]
+},
+{
+"name": "Joyful",
+"children": [
+{
+"name": "Cheerful",
+"children": []
+},
+{
+"name": "Playful",
+"children": []
+}
+]
+},
+{
+"name": "Optimistic",
+"children": [
+{
+"name": "Hopeful",
+"children": []
+},
+{
+"name": "Confident",
+"children": []
+}
+]
+}
+]
+},
+{
+"name": "Sad",
+"children": [
+{
+"name": "Lonely",
+"children": [
+{
+"name": "Abandoned",
+"children": []
+},
+{
+"name": "Isolated",
+"children": []
+}
+]
+},
+{
+"name": "Disappointed",
+"children": [
+{
+"name": "Let down",
+"children": []
+},
+{
+"name": "Discouraged",
+"children": []
+}
+]
+},
+{
+"name": "Hopeless",
+"children": [
+{
+"name": "Helpless",
+"children": []
+},
+{
+"name": "Depressed",
+"children": []
+}
+]
+}
+]
+},
+{
+"name": "Angry",
+"children": [
+{
+"name": "Frustrated",
+"children": [
+{
+"name": "Irritated",
+"children": []
+},
+{
+"name": "Annoyed",
+"children": []
+}
+]
+},
+{
+"name": "Hostile",
+"children": [
+{
+"name": "Resentful",
+"children": []
+},
+{
+"name": "Aggressive",
+"children": []
+}
+]
+},
+{
+"name": "Hurt",
+"children": [
+{
+"name": "Betrayed",
+"children": []
+},
+{
+"name": "Rejected",
+"children": []
+}
+]
+}
+]
+},
+{
+"name": "Fearful",
+"children": [
+{
+"name": "Anxious",
+"children": [
+{
+"name": "Worried",
+"children": []
+},
+{
+"name": "Tense",
+"children": []
+}
+]
+},
+{
+"name": "Scared",
+"children": [
+{
+"name": "Terrified",
+"children": []
+},
+{
+"name": "Petrified",
+"children": []
+}
+]
+},
+{
+"name": "Insecure",
+"children": [
+{
+"name": "Inferior",
+"children": []
+},
+{
+"name": "Unsure",
+"children": []
+}
+]
+}
+]
+},
+{
+"name": "Surprised",
+"children": [
+{
+"name": "Amazed",
+"children": [
+{
+"name": "Astounded",
+"children": []
+},
+{
+"name": "Awe",
+"children": []
+}
+]
+},
+{
+"name": "Shocked",
+"children": [
+{
+"name": "Stunned",
+"children": []
+},
+{
+"name": "Speechless",
+"children": []
+}
+]
+}
+]
+},
+{
+"name": "Disgusted",
+"children": [
+{
+"name": "Aversion",
+"children": [
+{
+"name": "Repulsed",
+"children": []
+},
+{
+"name": "Distaste",
+"children": []
+}
+]
+},
+{
+"name": "Judgmental",
+"children": [
+{
+"name": "Critical",
+"children": []
+},
+{
+"name": "Dismissive",
+"children": []
+}
+]
+}
+]
+}
+]
+}

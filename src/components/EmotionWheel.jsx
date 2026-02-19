@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { fetchEmotions } from "../api/emotionApi";
 import EmotionLevel from "./EmotionLevel";
 import FinalEmotion from "./FinalEmotion";
 
@@ -13,7 +12,13 @@ export default function EmotionWheel() {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    fetchEmotions().then(setTree);
+    fetch("/emotions.json")
+      .then((res) => {
+        if (!res.ok) throw new Error("Failed to load emotions.json");
+        return res.json();
+      })
+      .then(setTree)
+      .catch((err) => console.error(err));
   }, []);
 
   if (!tree) return <div className="text-center mt-10">Loading...</div>;
