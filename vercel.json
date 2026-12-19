@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [
+        { "type": "host", "value": { "inc": ["whatfeeling.com", "www.whatfeeling.com"] } }
+      ],
+      "destination": "https://whatfeeling.theeasilybored.com/:path",
+      "permanent": true
+    }
+  ]
+}
